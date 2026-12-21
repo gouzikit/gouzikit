@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 210" width="880" height="210" role="img" aria-label="GouziKit — AI Coding &amp; Multi-Account Isolation Toolbox">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 218" width="880" height="218" role="img" aria-label="GouziKit — AI Coding &amp; Multi-Account Isolation Toolbox">
   <defs>
     <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FFFFFF"/>
@@ -14,36 +14,37 @@
     </pattern>
   </defs>
 
-  <rect x="1" y="1" width="878" height="208" rx="16" fill="url(#bg-light)" stroke="#E2E8F0" stroke-width="1.5"/>
-  <rect x="1" y="1" width="878" height="208" rx="16" fill="url(#dots-light)" opacity="0.8"/>
+  <rect x="1" y="1" width="878" height="216" rx="16" fill="url(#bg-light)" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="1" y="1" width="878" height="216" rx="16" fill="url(#dots-light)" opacity="0.8"/>
   <rect x="28" y="24" width="76" height="4" rx="2" fill="url(#accent-light)"/>
 
-  <!-- Right subtle orbital shield emblem -->
-  <g transform="translate(740, 105)" opacity="0.9">
-    <circle cx="0" cy="0" r="56" fill="none" stroke="#E2E8F0" stroke-width="1.2" stroke-dasharray="4 5"/>
-    <circle cx="0" cy="0" r="38" fill="none" stroke="#7C3AED" stroke-width="1.2" opacity="0.55"/>
-    <path d="M0 -24 L20 -15 L20 2 C20 15 11 24 0 29 C-11 24 -20 15 -20 2 L-20 -15 Z" fill="none" stroke="#D97745" stroke-width="2.2" stroke-linejoin="round"/>
-    <path d="M-8 2 L-2 8 L10 -5" fill="none" stroke="#059669" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="48" cy="-28" r="4" fill="#0284C7"/>
-    <circle cx="-46" cy="30" r="3.5" fill="#D97745"/>
+  <!-- Right subtle orbital shield emblem (cleanly separated at x=768) -->
+  <g transform="translate(768, 108)" opacity="0.92">
+    <circle cx="0" cy="0" r="54" fill="none" stroke="#E2E8F0" stroke-width="1.2" stroke-dasharray="4 5"/>
+    <circle cx="0" cy="0" r="36" fill="none" stroke="#7C3AED" stroke-width="1.2" opacity="0.55"/>
+    <path d="M0 -22 L18 -14 L18 2 C18 14 10 22 0 27 C-10 22 -18 14 -18 2 L-18 -14 Z" fill="none" stroke="#D97745" stroke-width="2.2" stroke-linejoin="round"/>
+    <path d="M-7 2 L-2 7 L9 -4" fill="none" stroke="#059669" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="46" cy="-26" r="4" fill="#0284C7"/>
+    <circle cx="-44" cy="28" r="3.5" fill="#D97745"/>
   </g>
 
   <text x="28" y="54" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#D97745" letter-spacing="1.4">GOUZIKIT · 狗子工具箱</text>
-  <text x="28" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="31" font-weight="800" fill="#0F172A">AI Coding Infrastructure, Zero Bloat.</text>
-  <text x="28" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15" fill="#475569">专注打磨 AI 编程多账号防封隔离、自动化调度与开箱即用 Agent Skills —— 每一款工具都从真实踩坑中长出来</text>
+  <text x="28" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="30" font-weight="800" fill="#0F172A">AI Coding Infrastructure, Zero Bloat.</text>
+  <text x="28" y="124" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14.5" fill="#475569">专注打磨 AI 编程多账号防封隔离、自动调度与开箱即用 Agent Skills</text>
+  <text x="28" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13.5" fill="#475569" opacity="0.85">每一款工具都从真实踩坑中长出来 · 省事、可验证、零废话</text>
 
   <!-- Feature Pills -->
-  <g transform="translate(28, 150)">
-    <rect x="0" y="0" width="164" height="30" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/>
-    <text x="14" y="20" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#D97745">● 1 Account = 1 IP</text>
+  <g transform="translate(28, 166)">
+    <rect x="0" y="0" width="160" height="28" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/>
+    <text x="13" y="18.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" fill="#D97745">● 1 Account = 1 IP</text>
 
-    <rect x="176" y="0" width="154" height="30" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/>
-    <text x="190" y="20" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#059669">● Zero-Dep CLI</text>
+    <rect x="170" y="0" width="146" height="28" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/>
+    <text x="183" y="18.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" fill="#059669">● Zero-Dep CLI</text>
 
-    <rect x="342" y="0" width="162" height="30" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/>
-    <text x="356" y="20" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#7C3AED">● Agent Skills</text>
+    <rect x="326" y="0" width="150" height="28" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/>
+    <text x="339" y="18.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" fill="#7C3AED">● Agent Skills</text>
 
-    <rect x="516" y="0" width="144" height="30" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/>
-    <text x="530" y="20" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#0284C7">● Fail-Closed</text>
+    <rect x="486" y="0" width="136" height="28" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/>
+    <text x="499" y="18.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" fill="#0284C7">● Fail-Closed</text>
   </g>
 </svg>

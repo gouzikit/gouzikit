@@ -1,27 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 156" width="880" height="156" role="img" aria-label="gouzikit/claude-defender — Claude Multi-Account Isolation and Anti-Ban Suite">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 168" width="880" height="168" role="img" aria-label="gouzikit/claude-defender — Claude Multi-Account Isolation and Anti-Ban Suite">
   <defs>
     <linearGradient id="card-defender-light" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FFFFFF"/>
       <stop offset="100%" stop-color="#F8FAFC"/>
     </linearGradient>
   </defs>
-  <rect x="1" y="1" width="878" height="154" rx="14" fill="url(#card-defender-light)" stroke="#E2E8F0" stroke-width="1.5"/>
-  <rect x="1" y="18" width="4" height="120" rx="2" fill="#D97745"/>
+  <rect x="1" y="1" width="878" height="166" rx="14" fill="url(#card-defender-light)" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="1" y="18" width="4" height="132" rx="2" fill="#D97745"/>
 
-  <!-- Header row -->
-  <text x="26" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#D97745" letter-spacing="0.8">FLAGSHIP 01 · AGENT SKILL + ZERO-DEP CLI</text>
-  <text x="26" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="800" fill="#0F172A">claude-defender — Claude 多账号防封与全链路零泄露工具箱</text>
-  <text x="26" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#475569">1 账号 = 1 独立静态住宅/白名单 IP · Fail-Closed 门禁 · 本地/Docker/VM/VPS 一键装 · 远端 IPv6 阻断守卫</text>
-
-  <!-- Right command badge -->
-  <g transform="translate(570, 24)">
-    <rect x="0" y="0" width="286" height="36" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/>
-    <text x="14" y="22" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#D97745">$ npx skills add gouzikit/claude-defender</text>
+  <!-- Row 1: Eyebrow on left + Command pill on right (strictly y=16..46, zero overlap with title!) -->
+  <text x="26" y="36" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#D97745" letter-spacing="0.8">FLAGSHIP 01 · AGENT SKILL + ZERO-DEP CLI</text>
+  <g transform="translate(556, 16)">
+    <rect x="0" y="0" width="300" height="30" rx="7" fill="#F1F5F9" stroke="#CBD5E1"/>
+    <text x="13" y="19.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#D97745">$ npx skills add gouzikit/claude-defender</text>
   </g>
-  <text x="856" y="132" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#D97745">View Repo &amp; Playground →</text>
 
-  <!-- Tags -->
-  <g transform="translate(26, 114)">
+  <!-- Row 2: Full-width Title (y=78, completely clear of Row 1!) -->
+  <text x="26" y="78" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="21" font-weight="800" fill="#0F172A">claude-defender — Claude 多账号防封与全链路零泄露工具箱</text>
+
+  <!-- Row 3: Subtitle (y=106) -->
+  <text x="26" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13.8" fill="#475569">1 账号 = 1 独立静态住宅/白名单 IP · Fail-Closed 门禁 · 本地/Docker/VM/VPS 一键装 · 远端 IPv6 阻断守卫</text>
+
+  <!-- Row 4: Tags on left + CTA on right (y=124..150) -->
+  <g transform="translate(26, 124)">
     <rect x="0" y="0" width="124" height="26" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
     <text x="11" y="17" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#334155">IPv4-Only Guard</text>
     <rect x="134" y="0" width="116" height="26" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
@@ -31,4 +32,5 @@
     <rect x="412" y="0" width="98" height="26" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
     <text x="423" y="17" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#334155">HTML Audit</text>
   </g>
+  <text x="856" y="142" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#D97745">View Repo &amp; Playground →</text>
 </svg>

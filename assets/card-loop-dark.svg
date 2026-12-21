@@ -1,27 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 156" width="880" height="156" role="img" aria-label="gouzikit/loop — Multi-Account AI Coding Orchestrator and Control Console">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 168" width="880" height="168" role="img" aria-label="gouzikit/loop — Multi-Account AI Coding Orchestrator and Control Console">
   <defs>
     <linearGradient id="card-loop-dark" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0D1117"/>
       <stop offset="100%" stop-color="#131922"/>
     </linearGradient>
   </defs>
-  <rect x="1" y="1" width="878" height="154" rx="14" fill="url(#card-loop-dark)" stroke="#263040" stroke-width="1.5"/>
-  <rect x="1" y="18" width="4" height="120" rx="2" fill="#38BDF8"/>
+  <rect x="1" y="1" width="878" height="166" rx="14" fill="url(#card-loop-dark)" stroke="#263040" stroke-width="1.5"/>
+  <rect x="1" y="18" width="4" height="132" rx="2" fill="#38BDF8"/>
 
-  <!-- Header row -->
-  <text x="26" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#38BDF8" letter-spacing="0.8">FLAGSHIP 02 · MULTI-AGENT ORCHESTRATOR</text>
-  <text x="26" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="800" fill="#F0F6FC">loop（回环）— 多账号 AI 编码协同与跨端调度控制台</text>
-  <text x="26" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#94A3B8">Claude Code / Codex / Antigravity 多账号额度轮换、独立槽位防串号代理与跨设备自动化调度</text>
-
-  <!-- Right command badge -->
-  <g transform="translate(570, 24)">
-    <rect x="0" y="0" width="286" height="36" rx="8" fill="#0B1220" stroke="#2B374B"/>
-    <text x="14" y="22" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#38BDF8">$ git clone github.com/gouzikit/loop</text>
+  <!-- Row 1: Eyebrow on left + Command pill on right (strictly y=16..46, zero overlap with title!) -->
+  <text x="26" y="36" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#38BDF8" letter-spacing="0.8">FLAGSHIP 02 · MULTI-AGENT ORCHESTRATOR</text>
+  <g transform="translate(556, 16)">
+    <rect x="0" y="0" width="300" height="30" rx="7" fill="#0B1220" stroke="#2B374B"/>
+    <text x="13" y="19.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#38BDF8">$ git clone github.com/gouzikit/loop</text>
   </g>
-  <text x="856" y="132" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#38BDF8">Explore Loop →</text>
 
-  <!-- Tags -->
-  <g transform="translate(26, 114)">
+  <!-- Row 2: Full-width Title (y=78, completely clear of Row 1!) -->
+  <text x="26" y="78" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="21" font-weight="800" fill="#F0F6FC">loop（回环）— 多账号 AI 编码协同与跨端调度控制台</text>
+
+  <!-- Row 3: Subtitle (y=106) -->
+  <text x="26" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13.8" fill="#94A3B8">Claude Code / Codex / Antigravity 多账号额度轮换、独立槽位防串号代理与跨设备自动化调度</text>
+
+  <!-- Row 4: Tags on left + CTA on right (y=124..150) -->
+  <g transform="translate(26, 124)">
     <rect x="0" y="0" width="118" height="26" rx="6" fill="#161E2B" stroke="#2B374B"/>
     <text x="11" y="17" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#CBD5E1">Quota Rotation</text>
     <rect x="128" y="0" width="126" height="26" rx="6" fill="#161E2B" stroke="#2B374B"/>
@@ -31,4 +32,5 @@
     <rect x="378" y="0" width="92" height="26" rx="6" fill="#161E2B" stroke="#2B374B"/>
     <text x="389" y="17" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#CBD5E1">Auto Loop</text>
   </g>
+  <text x="856" y="142" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#38BDF8">Explore Loop →</text>
 </svg>
