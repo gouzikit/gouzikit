@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 210" width="880" height="210" role="img" aria-label="GouziKit — AI Coding &amp; Multi-Account Isolation Toolbox">
+  <defs>
+    <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#131922"/>
+    </linearGradient>
+    <linearGradient id="accent-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E8956B"/>
+      <stop offset="50%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <pattern id="dots-dark" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1B2432"/>
+    </pattern>
+  </defs>
+
+  <rect x="1" y="1" width="878" height="208" rx="16" fill="url(#bg-dark)" stroke="#263040" stroke-width="1.5"/>
+  <rect x="1" y="1" width="878" height="208" rx="16" fill="url(#dots-dark)" opacity="0.8"/>
+  <rect x="28" y="24" width="76" height="4" rx="2" fill="url(#accent-dark)"/>
+
+  <!-- Right subtle orbital shield emblem -->
+  <g transform="translate(740, 105)" opacity="0.9">
+    <circle cx="0" cy="0" r="56" fill="none" stroke="#263040" stroke-width="1.2" stroke-dasharray="4 5"/>
+    <circle cx="0" cy="0" r="38" fill="none" stroke="#8B5CF6" stroke-width="1.2" opacity="0.55"/>
+    <path d="M0 -24 L20 -15 L20 2 C20 15 11 24 0 29 C-11 24 -20 15 -20 2 L-20 -15 Z" fill="none" stroke="#E8956B" stroke-width="2.2" stroke-linejoin="round"/>
+    <path d="M-8 2 L-2 8 L10 -5" fill="none" stroke="#10B981" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="48" cy="-28" r="4" fill="#38BDF8"/>
+    <circle cx="-46" cy="30" r="3.5" fill="#E8956B"/>
+  </g>
+
+  <text x="28" y="54" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#E8956B" letter-spacing="1.4">GOUZIKIT · 狗子工具箱</text>
+  <text x="28" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="31" font-weight="800" fill="#F0F6FC">AI Coding Infrastructure, Zero Bloat.</text>
+  <text x="28" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15" fill="#94A3B8">专注打磨 AI 编程多账号防封隔离、自动化调度与开箱即用 Agent Skills —— 每一款工具都从真实踩坑中长出来</text>
+
+  <!-- Feature Pills -->
+  <g transform="translate(28, 150)">
+    <rect x="0" y="0" width="164" height="30" rx="8" fill="#161E2B" stroke="#2B374B"/>
+    <text x="14" y="20" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#E8956B">● 1 Account = 1 IP</text>
+
+    <rect x="176" y="0" width="154" height="30" rx="8" fill="#161E2B" stroke="#2B374B"/>
+    <text x="190" y="20" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#10B981">● Zero-Dep CLI</text>
+
+    <rect x="342" y="0" width="162" height="30" rx="8" fill="#161E2B" stroke="#2B374B"/>
+    <text x="356" y="20" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#8B5CF6">● Agent Skills</text>
+
+    <rect x="516" y="0" width="144" height="30" rx="8" fill="#161E2B" stroke="#2B374B"/>
+    <text x="530" y="20" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#38BDF8">● Fail-Closed</text>
+  </g>
+</svg>
