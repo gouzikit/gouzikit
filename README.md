@@ -2,9 +2,9 @@
 
 <a href="https://github.com/gouzikit/claude-defender">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-    <img alt="GouziKit — AI Coding Infrastructure, Zero Bloat" src="./assets/hero-light.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg?v=2" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg?v=2" />
+    <img alt="GouziKit — AI Coding Infrastructure, Zero Bloat" src="./assets/hero-light.svg?v=2" width="100%" />
   </picture>
 </a>
 
@@ -45,9 +45,9 @@
 <p>
   <a href="https://github.com/gouzikit/claude-defender">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-defender-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-defender-light.svg" />
-      <img alt="gouzikit/claude-defender — Claude Multi-Account Isolation & Anti-Ban Suite" src="./assets/card-defender-light.svg" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-defender-dark.svg?v=2" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-defender-light.svg?v=2" />
+      <img alt="gouzikit/claude-defender — Claude Multi-Account Isolation & Anti-Ban Suite" src="./assets/card-defender-light.svg?v=2" width="100%" />
     </picture>
   </a>
 </p>
@@ -55,9 +55,9 @@
 <p>
   <a href="https://github.com/gouzikit/loop">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-loop-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-loop-light.svg" />
-      <img alt="gouzikit/loop — Multi-Account AI Coding Orchestrator & Control Console" src="./assets/card-loop-light.svg" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-loop-dark.svg?v=2" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-loop-light.svg?v=2" />
+      <img alt="gouzikit/loop — Multi-Account AI Coding Orchestrator & Control Console" src="./assets/card-loop-light.svg?v=2" width="100%" />
     </picture>
   </a>
 </p>
