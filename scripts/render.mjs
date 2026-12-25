@@ -12,6 +12,9 @@ const ROOT = path.resolve(__dirname, '..');
 const ASSETS = path.join(ROOT, 'assets');
 fs.mkdirSync(ASSETS, { recursive: true });
 
+const LIVE = process.argv.includes('--live') || process.env.LIVE === '1';
+const USER = 'gouzikit';
+
 const CONFIG = {
   name: 'Gouzi',
   taglineZh: '试图用 AI 搓点真正好用的零废话工具。',
@@ -23,6 +26,8 @@ const CONFIG = {
   works: [
     {
       id: 'defender',
+      repo: 'claude-defender',
+      license: 'MIT',
       roman: 'i.',
       title: 'claude-defender',
       cn: '',
@@ -34,17 +39,59 @@ const CONFIG = {
     },
     {
       id: 'loop',
+      repo: 'loop',
+      license: 'Apache-2.0',
       roman: 'ii.',
       title: 'loop',
       cn: '回环',
       stars: '70',
-      meta: 'v1.2.70 · Apache-2.0',
+      meta: 'v1.2.75 · Apache-2.0',
       descZh: '轻量桌面 AI 编程工作台，免 Git 秒级存底回滚，多单并排审阅与手机加密接力。',
       descEn: 'Zero-Git snapshot workbench for Claude Code, Codex & Antigravity with E2E mobile handoff.',
       url: 'https://github.com/gouzikit/loop',
     },
   ],
 };
+
+async function ghJson(endpoint) {
+  const headers = {
+    Accept: 'application/vnd.github+json',
+    'User-Agent': 'gouzikit-profile-renderer',
+  };
+  if (process.env.GITHUB_TOKEN) {
+    headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
+  }
+  const res = await fetch(`https://api.github.com${endpoint}`, { headers });
+  if (!res.ok) throw new Error(`GitHub API ${endpoint} failed: HTTP ${res.status}`);
+  return res.json();
+}
+
+async function hydrateLiveStats() {
+  const [user, repos] = await Promise.all([
+    ghJson(`/users/${USER}`),
+    ghJson(`/users/${USER}/repos?per_page=100&type=owner`),
+  ]);
+  const ownRepos = Array.isArray(repos) ? repos.filter((r) => !r.fork) : [];
+  const totalStars = ownRepos.reduce((sum, r) => sum + (Number(r.stargazers_count) || 0), 0);
+  CONFIG.starsTotal = totalStars.toLocaleString('en-US');
+  CONFIG.followers = (Number(user.followers) || 0).toLocaleString('en-US');
+
+  for (const w of CONFIG.works) {
+    const repoObj = ownRepos.find((r) => r.name === w.repo);
+    if (repoObj) {
+      w.stars = (Number(repoObj.stargazers_count) || 0).toLocaleString('en-US');
+    }
+    try {
+      const rel = await ghJson(`/repos/${USER}/${w.repo}/releases/latest`);
+      if (rel?.tag_name) {
+        w.meta = `${rel.tag_name} · ${w.license}`;
+      }
+    } catch {
+      // Keep fallback meta if no latest release found
+    }
+  }
+  console.log(`Live stats fetched: ${CONFIG.starsTotal} stars · ${CONFIG.followers} followers · works=${CONFIG.works.map((w) => `${w.repo}:${w.stars}(${w.meta})`).join(', ')}`);
+}
 
 const THEMES = {
   light: {
@@ -215,7 +262,8 @@ function renderWork(mode, w) {
   const t = THEMES[mode];
   const titleText = w.cn ? `${esc(w.title)}<tspan font-family="${KAITI}" font-size="16" fill="${t.muted}">  ${esc(w.cn)}</tspan>` : esc(w.title);
   const dotStart = w.cn ? 148 : 194;
-  const dotEnd = w.cn ? 694 : 742;
+  const rightTextLen = String(w.stars).length * 7.8 + 28 + String(w.meta).length * 6.5;
+  const dotEnd = Math.min(760, Math.max(dotStart + 40, Math.round(898 - rightTextLen - 16)));
   return `<svg xmlns="http://www.w3.org/2000/svg" width="900" height="84" viewBox="0 0 900 84" role="img" aria-label="${esc(w.title)}: ${esc(w.descZh)}">
   <text x="2" y="27" font-family="${SERIF}" font-size="15" font-style="italic" fill="${t.accent}">${esc(w.roman)}</text>
   <text x="34" y="28" font-family="${SERIF}" font-size="20.5" fill="${t.ink}" letter-spacing="-0.2">${titleText}</text>
@@ -270,6 +318,10 @@ const CHIPS = [
   { id: 'x', label: 'X · @gouzikit', url: 'https://x.com/gouzikit' },
   { id: 'skill', label: 'npx skills add gouzikit/claude-defender', url: 'https://github.com/gouzikit/claude-defender#quick-start' },
 ];
+
+if (LIVE) {
+  await hydrateLiveStats();
+}
 
 for (const mode of ['light', 'dark']) {
   fs.writeFileSync(path.join(ASSETS, `editorial-hero-${mode}.svg`), renderHero(mode), 'utf8');
