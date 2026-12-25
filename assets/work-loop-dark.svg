@@ -2,7 +2,7 @@
   <text x="2" y="27" font-family="Georgia,'Times New Roman','Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" font-size="15" font-style="italic" fill="#8BA8FF">ii.</text>
   <text x="34" y="28" font-family="Georgia,'Times New Roman','Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" font-size="20.5" fill="#F0F6FC" letter-spacing="-0.2">loop<tspan font-family="'LXGW WenKai','Kaiti SC',STKaiti,'楷体',KaiTi,'Songti SC',Georgia,serif" font-size="16" fill="#A3B1C2">  回环</tspan></text>
   <line x1="148" y1="24" x2="708" y2="24" stroke="#546275" stroke-width="1.2" stroke-dasharray="1.5 6" stroke-linecap="round"/>
-  <text x="898" y="27" text-anchor="end" font-family="Georgia,'Times New Roman','Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" font-size="14" fill="#F0F6FC">74 <tspan fill="#8BA8FF">☆</tspan><tspan fill="#546275">  ·  </tspan><tspan font-size="12.5" font-style="italic" fill="#A3B1C2">v1.2.75 · Apache-2.0</tspan></text>
+  <text x="898" y="27" text-anchor="end" font-family="Georgia,'Times New Roman','Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" font-size="14" fill="#F0F6FC">75 <tspan fill="#8BA8FF">☆</tspan><tspan fill="#546275">  ·  </tspan><tspan font-size="12.5" font-style="italic" fill="#A3B1C2">v1.2.76 · Apache-2.0</tspan></text>
   <text x="34" y="53" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',-apple-system,sans-serif" font-size="13.5" fill="#C9D1D9">轻量桌面 AI 编程工作台，免 Git 秒级存底回滚，多单并排审阅与手机加密接力。</text>
   <text x="34" y="73" font-family="Georgia,'Times New Roman','Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" font-size="12.5" font-style="italic" fill="#A3B1C2">Zero-Git snapshot workbench for Claude Code, Codex &amp; Antigravity with E2E mobile handoff.</text>
 </svg>
