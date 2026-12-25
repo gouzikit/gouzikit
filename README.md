@@ -9,9 +9,9 @@
 <p>
   <a href="https://x.com/gouzikit">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/editorial-hero-dark.svg?v=27cdd72d" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/editorial-hero-light.svg?v=4a8dab9f" />
-      <img src="./assets/editorial-hero-light.svg?v=4a8dab9f" alt="Gouzi — 试图用 AI 搓点真正好用的零废话工具" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/editorial-hero-dark.svg?v=78ebc333" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/editorial-hero-light.svg?v=74675585" />
+      <img src="./assets/editorial-hero-light.svg?v=74675585" alt="Gouzi — 试图用 AI 搓点真正好用的零废话工具" width="100%" />
     </picture>
   </a>
 </p>
@@ -24,16 +24,16 @@
   </picture>
   <a href="https://github.com/gouzikit/claude-defender">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/work-defender-dark.svg?v=38963e79" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/work-defender-light.svg?v=21312646" />
-      <img src="./assets/work-defender-light.svg?v=21312646" alt="claude-defender — Claude Code 多账号防封隔离、IPv4 守卫与工作区沙箱" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/work-defender-dark.svg?v=8d19dd6b" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/work-defender-light.svg?v=65d7be09" />
+      <img src="./assets/work-defender-light.svg?v=65d7be09" alt="claude-defender — Claude Code 多账号防封隔离、IPv4 守卫与工作区沙箱" width="100%" />
     </picture>
   </a>
   <a href="https://github.com/gouzikit/loop">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/work-loop-dark.svg?v=a29d3c82" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/work-loop-light.svg?v=2a63d51a" />
-      <img src="./assets/work-loop-light.svg?v=2a63d51a" alt="loop 回环 — 轻量桌面 AI 编程工作台，免 Git 秒级存底回滚与手机加密接力" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/work-loop-dark.svg?v=4186a0f2" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/work-loop-light.svg?v=890fef87" />
+      <img src="./assets/work-loop-light.svg?v=890fef87" alt="loop 回环 — 轻量桌面 AI 编程工作台，免 Git 秒级存底回滚与手机加密接力" width="100%" />
     </picture>
   </a>
 </p>
