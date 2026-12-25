@@ -66,9 +66,9 @@
 
 ## 🧭 也许你需要（Quick Navigation）
 
-- 🛡️ **多账号防封、工作区沙箱与海外 VPS 加固（`v1.5`）**：[claude-defender](https://github.com/gouzikit/claude-defender) ｜ [🌐 30 秒在线体验与脚本生成器](https://gouzikit.github.io/claude-defender/) ｜ [🔒 工作区沙箱指南](https://github.com/gouzikit/claude-defender/blob/main/skills/claude-defender/references/workspace-sandbox-guide.md)
+- 🛡️ **多账号防封、工作区沙箱与海外 VPS 加固（`v1.5.1`）**：[claude-defender](https://github.com/gouzikit/claude-defender) ｜ [🌐 30 秒在线体验与脚本生成器](https://gouzikit.github.io/claude-defender/) ｜ [🔒 工作区沙箱指南](https://github.com/gouzikit/claude-defender/blob/main/skills/claude-defender/references/workspace-sandbox-guide.md)
 - 🧬 **高纯净白名单专线 + 多住宅 ISP + 高速分流实战指南**：[Hybrid Whitelist & Speed Guide](https://github.com/gouzikit/claude-defender/blob/main/skills/claude-defender/references/hybrid-whitelist-and-speed.md)（彻底解决远端双栈 IPv6 漂移、晚高峰自动切换与按套餐自动分配白名单）
-- 🔄 **桌面 AI 编程工作台 + 手机端到端加密接力（`v1.2.63`）**：[loop（回环）](https://github.com/gouzikit/loop) ｜ 支持 Claude Code（含 Opus 5.6 / Sonnet 5.6）、Codex、Antigravity 与 DeepSeek / GLM / Kimi，免 Git 秒级存底回滚、多单并排审阅
+- 🔄 **桌面 AI 编程工作台 + 手机端到端加密接力（`v1.2.70`）**：[loop（回环）](https://github.com/gouzikit/loop) ｜ 支持 Claude Code（含 Opus 5.6 / Sonnet 5.6）、Codex、Antigravity 与 DeepSeek / GLM / Kimi，免 Git 秒级存底回滚、多单并排审阅
 - ⚡ **一行装进你的 AI 助手（Claude Code / Antigravity / Codex / Cursor）**：
   ```bash
   npx skills add gouzikit/claude-defender
