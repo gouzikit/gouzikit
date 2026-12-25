@@ -9,57 +9,57 @@
 <p>
   <a href="https://x.com/gouzikit">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/editorial-hero-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/editorial-hero-light.svg" />
-      <img src="./assets/editorial-hero-light.svg" alt="Gouzi — 试图用 AI 搓点真正好用的零废话工具" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/editorial-hero-dark.svg?v=7f630fed" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/editorial-hero-light.svg?v=212f95bc" />
+      <img src="./assets/editorial-hero-light.svg?v=212f95bc" alt="Gouzi — 试图用 AI 搓点真正好用的零废话工具" width="100%" />
     </picture>
   </a>
 </p>
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/label-works-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/label-works-light.svg" />
-    <img src="./assets/label-works-light.svg" alt="一些作品 · some of my work" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/label-works-dark.svg?v=d29db520" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/label-works-light.svg?v=2ff0f274" />
+    <img src="./assets/label-works-light.svg?v=2ff0f274" alt="一些作品 · some of my work" width="100%" />
   </picture>
   <a href="https://github.com/gouzikit/claude-defender">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/work-defender-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/work-defender-light.svg" />
-      <img src="./assets/work-defender-light.svg" alt="claude-defender — Claude Code 多账号防封隔离、IPv4 守卫与工作区沙箱" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/work-defender-dark.svg?v=38963e79" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/work-defender-light.svg?v=21312646" />
+      <img src="./assets/work-defender-light.svg?v=21312646" alt="claude-defender — Claude Code 多账号防封隔离、IPv4 守卫与工作区沙箱" width="100%" />
     </picture>
   </a>
   <a href="https://github.com/gouzikit/loop">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/work-loop-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/work-loop-light.svg" />
-      <img src="./assets/work-loop-light.svg" alt="loop 回环 — 轻量桌面 AI 编程工作台，免 Git 秒级存底回滚与手机加密接力" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/work-loop-dark.svg?v=69502f15" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/work-loop-light.svg?v=ecdb7145" />
+      <img src="./assets/work-loop-light.svg?v=ecdb7145" alt="loop 回环 — 轻量桌面 AI 编程工作台，免 Git 秒级存底回滚与手机加密接力" width="100%" />
     </picture>
   </a>
 </p>
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/label-notes-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/label-notes-light.svg" />
-    <img src="./assets/label-notes-light.svg" alt="快速入口 · quick links" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/label-notes-dark.svg?v=af5824f2" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/label-notes-light.svg?v=3b3df2ff" />
+    <img src="./assets/label-notes-light.svg?v=3b3df2ff" alt="快速入口 · quick links" width="100%" />
   </picture>
 </p>
 
 <p>
-  <a href="https://gouzikit.github.io/claude-defender/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chip-playground-dark.svg" /><img src="./assets/chip-playground-light.svg" alt="30s 在线体检台" height="28" /></picture></a>
-  <a href="https://github.com/gouzikit/claude-defender/blob/main/skills/claude-defender/references/workspace-sandbox-guide.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chip-sandbox-dark.svg" /><img src="./assets/chip-sandbox-light.svg" alt="工作区沙箱指南" height="28" /></picture></a>
-  <a href="https://github.com/gouzikit/claude-defender/blob/main/skills/claude-defender/references/hybrid-whitelist-and-speed.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chip-whitelist-dark.svg" /><img src="./assets/chip-whitelist-light.svg" alt="白名单专线与分流" height="28" /></picture></a>
-  <a href="https://x.com/gouzikit"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chip-x-dark.svg" /><img src="./assets/chip-x-light.svg" alt="X · @gouzikit" height="28" /></picture></a>
-  <a href="https://github.com/gouzikit/claude-defender#quick-start"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chip-skill-dark.svg" /><img src="./assets/chip-skill-light.svg" alt="npx skills add gouzikit/claude-defender" height="28" /></picture></a>
+  <a href="https://gouzikit.github.io/claude-defender/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chip-playground-dark.svg?v=837339ff" /><img src="./assets/chip-playground-light.svg?v=2eeede10" alt="30s 在线体检台" height="28" /></picture></a>
+  <a href="https://github.com/gouzikit/claude-defender/blob/main/skills/claude-defender/references/workspace-sandbox-guide.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chip-sandbox-dark.svg?v=c577635d" /><img src="./assets/chip-sandbox-light.svg?v=eb033d23" alt="工作区沙箱指南" height="28" /></picture></a>
+  <a href="https://github.com/gouzikit/claude-defender/blob/main/skills/claude-defender/references/hybrid-whitelist-and-speed.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chip-whitelist-dark.svg?v=06b289f9" /><img src="./assets/chip-whitelist-light.svg?v=36c3b02e" alt="白名单专线与分流" height="28" /></picture></a>
+  <a href="https://x.com/gouzikit"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chip-x-dark.svg?v=4f5caf45" /><img src="./assets/chip-x-light.svg?v=c407b9bb" alt="X · @gouzikit" height="28" /></picture></a>
+  <a href="https://github.com/gouzikit/claude-defender#quick-start"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chip-skill-dark.svg?v=c62cfff0" /><img src="./assets/chip-skill-light.svg?v=eb7c6201" alt="npx skills add gouzikit/claude-defender" height="28" /></picture></a>
 </p>
 
 <p>
   <a href="https://github.com/gouzikit">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
-      <img src="./assets/footer-light.svg" alt="每一款工具，都从真实踩坑里长出来。— GouziKit" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg?v=4439a7f2" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg?v=b27a0216" />
+      <img src="./assets/footer-light.svg?v=b27a0216" alt="每一款工具，都从真实踩坑里长出来。— GouziKit" width="100%" />
     </picture>
   </a>
 </p>
