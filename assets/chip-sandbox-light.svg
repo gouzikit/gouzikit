@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="125" height="28" viewBox="0 0 125 28" role="img" aria-label="工作区沙箱指南">
+  <rect x="0.75" y="0.75" width="123.5" height="26.5" rx="13.25" fill="#F6F8FC" stroke="#DCE3F0" stroke-width="1"/>
+  <circle cx="12" cy="14" r="2.6" fill="#4B6FFF"/>
+  <text x="22" y="18" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',-apple-system,sans-serif" font-size="12" fill="#57606A">工作区沙箱指南</text>
+</svg>

@@ -64,20 +64,20 @@ const THEMES = {
     flowerStem: '#6AA87C',
   },
   dark: {
-    ink: '#E6EDF3',
-    body: '#9198A1',
-    muted: '#768390',
-    faint: '#636E7B',
-    rule: '#2B313B',
-    dot: '#3D444D',
-    accent: '#7998FF',
-    accentSoft: '#A5B8FF',
+    ink: '#F0F6FC',
+    body: '#C9D1D9',
+    muted: '#A3B1C2',
+    faint: '#8B99AC',
+    rule: '#3B4656',
+    dot: '#546275',
+    accent: '#8BA8FF',
+    accentSoft: '#B8CAFF',
     dogOutline: '#0D1117',
-    dogFill: '#E6EDF3',
-    dogShade: '#B6C6F5',
-    dogCheek: '#F3A6B8',
-    flowerCenter: '#F5C469',
-    flowerStem: '#7BC091',
+    dogFill: '#F0F6FC',
+    dogShade: '#C6D4FA',
+    dogCheek: '#F7B4C4',
+    flowerCenter: '#FAD27D',
+    flowerStem: '#8AD0A0',
   },
 };
 
@@ -146,31 +146,31 @@ function renderHero(mode) {
   <clipPath id="above-hz-${mode}"><rect x="0" y="0" width="900" height="190"/></clipPath>
 
   <!-- Subtle sky scene -->
-  <g class="cloud" fill="${t.accent}" opacity="0.14">
+  <g class="cloud" fill="${t.accent}" opacity="${mode === 'dark' ? '0.26' : '0.14'}">
     <rect x="478" y="38" width="16" height="4"/>
     <rect x="470" y="42" width="32" height="4"/>
     <rect x="466" y="46" width="42" height="4"/>
   </g>
-  <g class="cloud" style="animation-delay:-12s" fill="${t.accent}" opacity="0.12">
+  <g class="cloud" style="animation-delay:-12s" fill="${t.accent}" opacity="${mode === 'dark' ? '0.22' : '0.12'}">
     <rect x="692" y="24" width="14" height="3"/>
     <rect x="686" y="27" width="26" height="3"/>
     <rect x="682" y="30" width="34" height="3"/>
   </g>
-  <g class="birds" fill="none" stroke="${t.accent}" stroke-width="1.15" stroke-linecap="round" opacity="0.52">
+  <g class="birds" fill="none" stroke="${t.accent}" stroke-width="1.2" stroke-linecap="round" opacity="${mode === 'dark' ? '0.72' : '0.52'}">
     <path d="M562 82 q3.5 -3.5 7 0 q3.5 -3.5 7 0"/>
     <path d="M584 94 q2.5 -2.8 5 0 q2.5 -2.8 5 0"/>
   </g>
 
   <!-- Rising sun on horizon -->
   <g clip-path="url(#above-hz-${mode})">
-    <circle class="rays" cx="585" cy="190" r="42" fill="none" stroke="${t.accent}" stroke-width="1.35" stroke-linecap="round" stroke-dasharray="1.5 10" opacity="0.5"/>
-    <circle cx="585" cy="190" r="30" fill="${t.accent}" opacity="0.06"/>
-    <path d="M555 190 a30 30 0 0 1 60 0" fill="none" stroke="${t.accent}" stroke-width="1.4" opacity="0.62"/>
+    <circle class="rays" cx="585" cy="190" r="42" fill="none" stroke="${t.accent}" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="1.5 10" opacity="${mode === 'dark' ? '0.7' : '0.5'}"/>
+    <circle cx="585" cy="190" r="30" fill="${t.accent}" opacity="${mode === 'dark' ? '0.14' : '0.06'}"/>
+    <path d="M555 190 a30 30 0 0 1 60 0" fill="none" stroke="${t.accent}" stroke-width="1.5" opacity="${mode === 'dark' ? '0.82' : '0.62'}"/>
   </g>
 
   <!-- Tiny pixel boat -->
   <g transform="translate(442 190)">
-    <g class="boat"><g class="bob" fill="${t.accent}" opacity="0.55" shape-rendering="crispEdges">
+    <g class="boat"><g class="bob" fill="${t.accent}" opacity="${mode === 'dark' ? '0.75' : '0.55'}" shape-rendering="crispEdges">
       <rect x="4" y="-10" width="2" height="2"/>
       <rect x="2" y="-8" width="4" height="2"/>
       <rect x="0" y="-6" width="6" height="2"/>
@@ -180,8 +180,8 @@ function renderHero(mode) {
   </g>
 
   <!-- Hairline horizon -->
-  <line x1="0" y1="190" x2="900" y2="190" stroke="${t.rule}" stroke-width="1.1"/>
-  <g class="rp" stroke="${t.accent}" stroke-width="1.1" stroke-linecap="round" opacity="0.28">
+  <line x1="0" y1="190" x2="900" y2="190" stroke="${t.rule}" stroke-width="1.15"/>
+  <g class="rp" stroke="${t.accent}" stroke-width="1.15" stroke-linecap="round" opacity="${mode === 'dark' ? '0.48' : '0.28'}">
     <line x1="567" y1="200" x2="603" y2="200"/>
     <line x1="575" y1="207" x2="595" y2="207"/>
   </g>
@@ -228,19 +228,48 @@ function renderWork(mode, w) {
 
 function renderFooter(mode) {
   const t = THEMES[mode];
+  const glow = mode === 'dark'
+    ? `<defs><radialGradient id="ft-glow" cx="50%" cy="46%" r="36%"><stop offset="0%" stop-color="#8BA8FF" stop-opacity="0.14"/><stop offset="100%" stop-color="#8BA8FF" stop-opacity="0"/></radialGradient></defs><rect x="180" y="10" width="540" height="110" fill="url(#ft-glow)"/>`
+    : '';
   return `<svg xmlns="http://www.w3.org/2000/svg" width="900" height="126" viewBox="0 0 900 126" role="img" aria-label="${esc(CONFIG.mottoZh)}">
+  ${glow}
   <line x1="0" y1="8" x2="900" y2="8" stroke="${t.rule}" stroke-width="1"/>
   ${pixelPuppySvg(t, 434, 18, 2.2)}
-  <g stroke="${t.accent}" stroke-width="1" stroke-linecap="round" opacity="0.32">
+  <g stroke="${t.accent}" stroke-width="1.1" stroke-linecap="round" opacity="${mode === 'dark' ? '0.52' : '0.32'}">
     <line x1="436" y1="58" x2="464" y2="58"/>
     <line x1="442" y1="63" x2="458" y2="63"/>
   </g>
   ${pixelFlowerSvg(t, 282, 74, 1.9)}
   ${pixelFlowerSvg(t, 608, 74, 1.9)}
-  <text x="450" y="88" text-anchor="middle" font-family="${KAITI}" font-size="15.5" fill="${t.body}" letter-spacing="1.2">${esc(CONFIG.mottoZh)}</text>
-  <text x="450" y="114" text-anchor="middle" font-family="${SERIF}" font-size="10.5" fill="${t.faint}" letter-spacing="2.8">${esc(CONFIG.colophon)}</text>
+  <text x="450" y="88" text-anchor="middle" font-family="${KAITI}" font-size="15.5" fill="${mode === 'dark' ? t.ink : t.body}" letter-spacing="1.2">${esc(CONFIG.mottoZh)}</text>
+  <text x="450" y="114" text-anchor="middle" font-family="${SERIF}" font-size="10.5" fill="${mode === 'dark' ? t.muted : t.faint}" letter-spacing="2.8">${esc(CONFIG.colophon)}</text>
 </svg>`;
 }
+
+function renderChip(mode, label, accentDot = true) {
+  const t = THEMES[mode];
+  // Estimate width cleanly for mixed ASCII + CJK
+  let units = 0;
+  for (const ch of label) units += /[\u4e00-\u9fff]/.test(ch) ? 12.6 : 6.3;
+  const padL = accentDot ? 22 : 12;
+  const w = Math.ceil(padL + units + 14);
+  const bg = mode === 'dark' ? '#161E2B' : '#F6F8FC';
+  const stroke = mode === 'dark' ? '#36445A' : '#DCE3F0';
+  const dot = accentDot ? `<circle cx="12" cy="14" r="2.6" fill="${t.accent}"/>` : '';
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="28" viewBox="0 0 ${w} 28" role="img" aria-label="${esc(label)}">
+  <rect x="0.75" y="0.75" width="${w - 1.5}" height="26.5" rx="13.25" fill="${bg}" stroke="${stroke}" stroke-width="1"/>
+  ${dot}
+  <text x="${padL}" y="18" font-family="${SANS_ZH}" font-size="12" fill="${mode === 'dark' ? t.ink : t.body}">${esc(label)}</text>
+</svg>`;
+}
+
+const CHIPS = [
+  { id: 'playground', label: '30s 在线体检台', url: 'https://gouzikit.github.io/claude-defender/' },
+  { id: 'sandbox', label: '工作区沙箱指南', url: 'https://github.com/gouzikit/claude-defender/blob/main/skills/claude-defender/references/workspace-sandbox-guide.md' },
+  { id: 'whitelist', label: '白名单专线与分流', url: 'https://github.com/gouzikit/claude-defender/blob/main/skills/claude-defender/references/hybrid-whitelist-and-speed.md' },
+  { id: 'x', label: 'X · @gouzikit', url: 'https://x.com/gouzikit' },
+  { id: 'skill', label: 'npx skills add gouzikit/claude-defender', url: 'https://github.com/gouzikit/claude-defender#quick-start' },
+];
 
 for (const mode of ['light', 'dark']) {
   fs.writeFileSync(path.join(ASSETS, `editorial-hero-${mode}.svg`), renderHero(mode), 'utf8');
@@ -249,8 +278,16 @@ for (const mode of ['light', 'dark']) {
   for (const w of CONFIG.works) {
     fs.writeFileSync(path.join(ASSETS, `work-${w.id}-${mode}.svg`), renderWork(mode, w), 'utf8');
   }
+  for (const c of CHIPS) {
+    fs.writeFileSync(path.join(ASSETS, `chip-${c.id}-${mode}.svg`), renderChip(mode, c.label, true), 'utf8');
+  }
   fs.writeFileSync(path.join(ASSETS, `footer-${mode}.svg`), renderFooter(mode), 'utf8');
 }
+
+const chipsHtml = CHIPS.map(
+  (c) =>
+    `  <a href="${c.url}"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chip-${c.id}-dark.svg" /><img src="./assets/chip-${c.id}-light.svg" alt="${esc(c.label)}" height="28" /></picture></a>`,
+).join('\n');
 
 const readme = `<!-- Generated by scripts/render.mjs -->
 
@@ -300,14 +337,9 @@ const readme = `<!-- Generated by scripts/render.mjs -->
   </picture>
 </p>
 
-* **30 秒免安装在线体检台**：[gouzikit.github.io/claude-defender](https://gouzikit.github.io/claude-defender/)
-* **工作区沙箱与白名单实战指南**：[Workspace Sandbox Guide](https://github.com/gouzikit/claude-defender/blob/main/skills/claude-defender/references/workspace-sandbox-guide.md) · [Hybrid Whitelist & Speed Guide](https://github.com/gouzikit/claude-defender/blob/main/skills/claude-defender/references/hybrid-whitelist-and-speed.md)
-* **在 X 上同步每周开发进展**：[@gouzikit](https://x.com/gouzikit)
-* **一行装进你的 AI 助手**（Claude Code / Codex / Antigravity / Cursor）：
-
-\`\`\`bash
-npx skills add gouzikit/claude-defender
-\`\`\`
+<p>
+${chipsHtml}
+</p>
 
 <p>
   <a href="https://github.com/gouzikit">

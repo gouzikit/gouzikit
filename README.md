@@ -46,14 +46,13 @@
   </picture>
 </p>
 
-* **30 秒免安装在线体检台**：[gouzikit.github.io/claude-defender](https://gouzikit.github.io/claude-defender/)
-* **工作区沙箱与白名单实战指南**：[Workspace Sandbox Guide](https://github.com/gouzikit/claude-defender/blob/main/skills/claude-defender/references/workspace-sandbox-guide.md) · [Hybrid Whitelist & Speed Guide](https://github.com/gouzikit/claude-defender/blob/main/skills/claude-defender/references/hybrid-whitelist-and-speed.md)
-* **在 X 上同步每周开发进展**：[@gouzikit](https://x.com/gouzikit)
-* **一行装进你的 AI 助手**（Claude Code / Codex / Antigravity / Cursor）：
-
-```bash
-npx skills add gouzikit/claude-defender
-```
+<p>
+  <a href="https://gouzikit.github.io/claude-defender/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chip-playground-dark.svg" /><img src="./assets/chip-playground-light.svg" alt="30s 在线体检台" height="28" /></picture></a>
+  <a href="https://github.com/gouzikit/claude-defender/blob/main/skills/claude-defender/references/workspace-sandbox-guide.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chip-sandbox-dark.svg" /><img src="./assets/chip-sandbox-light.svg" alt="工作区沙箱指南" height="28" /></picture></a>
+  <a href="https://github.com/gouzikit/claude-defender/blob/main/skills/claude-defender/references/hybrid-whitelist-and-speed.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chip-whitelist-dark.svg" /><img src="./assets/chip-whitelist-light.svg" alt="白名单专线与分流" height="28" /></picture></a>
+  <a href="https://x.com/gouzikit"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chip-x-dark.svg" /><img src="./assets/chip-x-light.svg" alt="X · @gouzikit" height="28" /></picture></a>
+  <a href="https://github.com/gouzikit/claude-defender#quick-start"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chip-skill-dark.svg" /><img src="./assets/chip-skill-light.svg" alt="npx skills add gouzikit/claude-defender" height="28" /></picture></a>
+</p>
 
 <p>
   <a href="https://github.com/gouzikit">

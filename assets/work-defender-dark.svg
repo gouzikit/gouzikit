@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="84" viewBox="0 0 900 84" role="img" aria-label="claude-defender: Claude Code 多账号防封隔离、IPv4 守卫、工作区沙箱与 30 秒在线体检。">
-  <text x="2" y="27" font-family="Georgia,'Times New Roman','Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" font-size="15" font-style="italic" fill="#7998FF">i.</text>
-  <text x="34" y="28" font-family="Georgia,'Times New Roman','Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" font-size="20.5" fill="#E6EDF3" letter-spacing="-0.2">claude-defender</text>
-  <line x1="194" y1="24" x2="742" y2="24" stroke="#3D444D" stroke-width="1.2" stroke-dasharray="1.5 6" stroke-linecap="round"/>
-  <text x="898" y="27" text-anchor="end" font-family="Georgia,'Times New Roman','Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" font-size="14" fill="#E6EDF3">81 <tspan fill="#7998FF">☆</tspan><tspan fill="#3D444D">  ·  </tspan><tspan font-size="12.5" font-style="italic" fill="#768390">v1.5.1 · MIT</tspan></text>
-  <text x="34" y="53" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',-apple-system,sans-serif" font-size="13.5" fill="#9198A1">Claude Code 多账号防封隔离、IPv4 守卫、工作区沙箱与 30 秒在线体检。</text>
-  <text x="34" y="73" font-family="Georgia,'Times New Roman','Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" font-size="12.5" font-style="italic" fill="#768390">Fail-closed multi-account sandbox, IPv4-only DoH guard &amp; zero-dep Agent Skill.</text>
+  <text x="2" y="27" font-family="Georgia,'Times New Roman','Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" font-size="15" font-style="italic" fill="#8BA8FF">i.</text>
+  <text x="34" y="28" font-family="Georgia,'Times New Roman','Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" font-size="20.5" fill="#F0F6FC" letter-spacing="-0.2">claude-defender</text>
+  <line x1="194" y1="24" x2="742" y2="24" stroke="#546275" stroke-width="1.2" stroke-dasharray="1.5 6" stroke-linecap="round"/>
+  <text x="898" y="27" text-anchor="end" font-family="Georgia,'Times New Roman','Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" font-size="14" fill="#F0F6FC">81 <tspan fill="#8BA8FF">☆</tspan><tspan fill="#546275">  ·  </tspan><tspan font-size="12.5" font-style="italic" fill="#A3B1C2">v1.5.1 · MIT</tspan></text>
+  <text x="34" y="53" font-family="'Noto Sans SC','PingFang SC','Microsoft YaHei',-apple-system,sans-serif" font-size="13.5" fill="#C9D1D9">Claude Code 多账号防封隔离、IPv4 守卫、工作区沙箱与 30 秒在线体检。</text>
+  <text x="34" y="73" font-family="Georgia,'Times New Roman','Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" font-size="12.5" font-style="italic" fill="#A3B1C2">Fail-closed multi-account sandbox, IPv4-only DoH guard &amp; zero-dep Agent Skill.</text>
 </svg>
