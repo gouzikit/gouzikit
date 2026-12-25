@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="126" viewBox="0 0 900 126" role="img" aria-label="每一款工具，都从真实踩坑里长出来。">
+  <line x1="0" y1="8" x2="900" y2="8" stroke="#E2E6EC" stroke-width="1"/>
+  <g transform="translate(434 18) scale(2.2)" shape-rendering="crispEdges">
+    <path fill="#1F2A56" d="M3 1h2v1h-2M9 1h2v1h-2M2 2h1v3h-1M5 2h4v1h-4M11 2h1v3h-1M2 5h1v4h-1M11 5h1v4h-1M3 9h1v1h-1M10 9h1v1h-1M4 10h6v1h-6M3 11h1v4h-1M10 11h1v4h-1M11 11h2v1h-2M13 10h1v2h-1M4 15h2v1h-2M8 15h2v1h-2M6 14h2v1h-2"/>
+    <path fill="#4B6FFF" d="M3 2h2v3h-2M9 2h2v3h-2M11 12h2v1h-2M12 11h1v1h-1"/>
+    <path fill="#8DA4FF" d="M4 2h1v2h-1M9 2h1v2h-1"/>
+    <path fill="#FFFFFF" d="M5 3h4v2h-4M3 5h8v4h-8M4 9h6v1h-6M4 11h6v3h-6M4 14h2v1h-2M8 14h2v1h-2"/>
+    <path fill="#DCE4FF" d="M4 12h1v2h-1M9 12h1v2h-1M5 13h4v1h-4"/>
+    <path fill="#1F2A56" d="M5 6h1v1h-1M8 6h1v1h-1M6 7h2v1h-2"/>
+    <path fill="#F3A6B8" d="M4 7h1v1h-1M9 7h1v1h-1"/>
+    <path fill="#4B6FFF" d="M4 10h6v1h-6"/>
+  </g>
+  <g stroke="#4B6FFF" stroke-width="1" stroke-linecap="round" opacity="0.32">
+    <line x1="436" y1="58" x2="464" y2="58"/>
+    <line x1="442" y1="63" x2="458" y2="63"/>
+  </g>
+  <g transform="translate(282 74) scale(1.9)" shape-rendering="crispEdges">
+    <rect x="2" y="0" width="1" height="1" fill="#8DA4FF"/>
+    <rect x="1" y="1" width="1" height="1" fill="#8DA4FF"/>
+    <rect x="3" y="1" width="1" height="1" fill="#8DA4FF"/>
+    <rect x="2" y="2" width="1" height="1" fill="#8DA4FF"/>
+    <rect x="2" y="1" width="1" height="1" fill="#F5C469"/>
+    <rect x="2" y="3" width="1" height="3" fill="#6AA87C"/>
+  </g>
+  <g transform="translate(608 74) scale(1.9)" shape-rendering="crispEdges">
+    <rect x="2" y="0" width="1" height="1" fill="#8DA4FF"/>
+    <rect x="1" y="1" width="1" height="1" fill="#8DA4FF"/>
+    <rect x="3" y="1" width="1" height="1" fill="#8DA4FF"/>
+    <rect x="2" y="2" width="1" height="1" fill="#8DA4FF"/>
+    <rect x="2" y="1" width="1" height="1" fill="#F5C469"/>
+    <rect x="2" y="3" width="1" height="3" fill="#6AA87C"/>
+  </g>
+  <text x="450" y="88" text-anchor="middle" font-family="'LXGW WenKai','Kaiti SC',STKaiti,'楷体',KaiTi,'Songti SC',Georgia,serif" font-size="15.5" fill="#57606A" letter-spacing="1.2">每一款工具，都从真实踩坑里长出来。</text>
+  <text x="450" y="114" text-anchor="middle" font-family="Georgia,'Times New Roman','Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" font-size="10.5" fill="#9AA4B2" letter-spacing="2.8">GOUZIKIT · OPEN SOURCE · 2026</text>
+</svg>

@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="226" viewBox="0 0 900 226" role="img" aria-label="Gouzi — 试图用 AI 搓点真正好用的零废话工具。 Building quiet, zero-bloat tools for AI coding.">
+  <title>Gouzi — 试图用 AI 搓点真正好用的零废话工具。</title>
+  <style>
+    @keyframes dotPulse { 0%,100% { opacity: 1; } 50% { opacity: .4; } }
+    @keyframes spinSlow { to { transform: rotate(360deg); } }
+    @keyframes cloudDrift { 0%,100% { transform: translateX(0); } 50% { transform: translateX(28px); } }
+    @keyframes birdFloat { 0%,100% { transform: translate(0, 0); } 50% { transform: translate(24px, -6px); } }
+    @keyframes boatDrift { 0%,100% { transform: translateX(0); } 50% { transform: translateX(26px); } }
+    @keyframes boatBob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-1.2px); } }
+    @keyframes rippleBreath { 0%,100% { transform: scaleX(1); } 50% { transform: scaleX(.78); } }
+    @keyframes starTwinkle { 0%,100% { opacity: .45; } 50% { opacity: 1; } }
+    .dot { animation: dotPulse 4.6s ease-in-out infinite; }
+    .rays { transform-box: fill-box; transform-origin: center; animation: spinSlow 90s linear infinite; }
+    .cloud { animation: cloudDrift 30s ease-in-out infinite; }
+    .birds { animation: birdFloat 42s ease-in-out infinite; }
+    .boat { animation: boatDrift 56s ease-in-out infinite; }
+    .bob { animation: boatBob 3.6s ease-in-out infinite; }
+    .rp { transform-box: fill-box; transform-origin: center; animation: rippleBreath 5s ease-in-out infinite; }
+    .tw { animation: starTwinkle 3.8s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .dot,.rays,.cloud,.birds,.boat,.bob,.rp,.tw { animation: none; }
+    }
+  </style>
+
+  <clipPath id="above-hz-dark"><rect x="0" y="0" width="900" height="190"/></clipPath>
+
+  <!-- Subtle sky scene -->
+  <g class="cloud" fill="#7998FF" opacity="0.14">
+    <rect x="478" y="38" width="16" height="4"/>
+    <rect x="470" y="42" width="32" height="4"/>
+    <rect x="466" y="46" width="42" height="4"/>
+  </g>
+  <g class="cloud" style="animation-delay:-12s" fill="#7998FF" opacity="0.12">
+    <rect x="692" y="24" width="14" height="3"/>
+    <rect x="686" y="27" width="26" height="3"/>
+    <rect x="682" y="30" width="34" height="3"/>
+  </g>
+  <g class="birds" fill="none" stroke="#7998FF" stroke-width="1.15" stroke-linecap="round" opacity="0.52">
+    <path d="M562 82 q3.5 -3.5 7 0 q3.5 -3.5 7 0"/>
+    <path d="M584 94 q2.5 -2.8 5 0 q2.5 -2.8 5 0"/>
+  </g>
+
+  <!-- Rising sun on horizon -->
+  <g clip-path="url(#above-hz-dark)">
+    <circle class="rays" cx="585" cy="190" r="42" fill="none" stroke="#7998FF" stroke-width="1.35" stroke-linecap="round" stroke-dasharray="1.5 10" opacity="0.5"/>
+    <circle cx="585" cy="190" r="30" fill="#7998FF" opacity="0.06"/>
+    <path d="M555 190 a30 30 0 0 1 60 0" fill="none" stroke="#7998FF" stroke-width="1.4" opacity="0.62"/>
+  </g>
+
+  <!-- Tiny pixel boat -->
+  <g transform="translate(442 190)">
+    <g class="boat"><g class="bob" fill="#7998FF" opacity="0.55" shape-rendering="crispEdges">
+      <rect x="4" y="-10" width="2" height="2"/>
+      <rect x="2" y="-8" width="4" height="2"/>
+      <rect x="0" y="-6" width="6" height="2"/>
+      <rect x="0" y="-4" width="10" height="2"/>
+      <rect x="2" y="-2" width="6" height="2"/>
+    </g></g>
+  </g>
+
+  <!-- Hairline horizon -->
+  <line x1="0" y1="190" x2="900" y2="190" stroke="#2B313B" stroke-width="1.1"/>
+  <g class="rp" stroke="#7998FF" stroke-width="1.1" stroke-linecap="round" opacity="0.28">
+    <line x1="567" y1="200" x2="603" y2="200"/>
+    <line x1="575" y1="207" x2="595" y2="207"/>
+  </g>
+
+  <!-- Pixel puppy & blossom on right horizon -->
+  <g transform="translate(780 148) scale(2.65)" shape-rendering="crispEdges">
+    <path fill="#0D1117" d="M3 1h2v1h-2M9 1h2v1h-2M2 2h1v3h-1M5 2h4v1h-4M11 2h1v3h-1M2 5h1v4h-1M11 5h1v4h-1M3 9h1v1h-1M10 9h1v1h-1M4 10h6v1h-6M3 11h1v4h-1M10 11h1v4h-1M11 11h2v1h-2M13 10h1v2h-1M4 15h2v1h-2M8 15h2v1h-2M6 14h2v1h-2"/>
+    <path fill="#7998FF" d="M3 2h2v3h-2M9 2h2v3h-2M11 12h2v1h-2M12 11h1v1h-1"/>
+    <path fill="#A5B8FF" d="M4 2h1v2h-1M9 2h1v2h-1"/>
+    <path fill="#E6EDF3" d="M5 3h4v2h-4M3 5h8v4h-8M4 9h6v1h-6M4 11h6v3h-6M4 14h2v1h-2M8 14h2v1h-2"/>
+    <path fill="#B6C6F5" d="M4 12h1v2h-1M9 12h1v2h-1M5 13h4v1h-4"/>
+    <path fill="#0D1117" d="M5 6h1v1h-1M8 6h1v1h-1M6 7h2v1h-2"/>
+    <path fill="#F3A6B8" d="M4 7h1v1h-1M9 7h1v1h-1"/>
+    <path fill="#7998FF" d="M4 10h6v1h-6"/>
+  </g>
+  <g transform="translate(826 177) scale(2.1)" shape-rendering="crispEdges">
+    <rect x="2" y="0" width="1" height="1" fill="#A5B8FF"/>
+    <rect x="1" y="1" width="1" height="1" fill="#A5B8FF"/>
+    <rect x="3" y="1" width="1" height="1" fill="#A5B8FF"/>
+    <rect x="2" y="2" width="1" height="1" fill="#A5B8FF"/>
+    <rect x="2" y="1" width="1" height="1" fill="#F5C469"/>
+    <rect x="2" y="3" width="1" height="3" fill="#7BC091"/>
+  </g>
+
+  <!-- Editorial Masthead (Left) -->
+  <text x="2" y="64" font-family="Georgia,'Times New Roman','Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" font-size="56" font-style="italic" fill="#E6EDF3" letter-spacing="-0.8">Gouzi<tspan class="dot" font-style="normal" fill="#7998FF">.</tspan></text>
+  <text x="4" y="102" font-family="'LXGW WenKai','Kaiti SC',STKaiti,'楷体',KaiTi,'Songti SC',Georgia,serif" font-size="16.5" fill="#9198A1" letter-spacing="0.4">试图用 AI 搓点真正好用的零废话工具。</text>
+  <text x="4" y="124" font-family="Georgia,'Times New Roman','Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" font-size="13.5" font-style="italic" fill="#768390">Building quiet, zero-bloat tools for AI coding.</text>
+
+  <!-- Live stats whisper -->
+  <g transform="translate(4 148)">
+    <path class="tw" transform="translate(0 1) scale(0.95)" fill="#7998FF" d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Zm0 2.445L6.615 5.5a.75.75 0 0 1-.564.41l-3.097.45 2.24 2.184a.75.75 0 0 1 .216.664l-.528 3.084 2.769-1.456a.75.75 0 0 1 .698 0l2.77 1.456-.53-3.084a.75.75 0 0 1 .216-.664l2.24-2.183-3.096-.45a.75.75 0 0 1-.564-.41L8 2.694Z"/>
+    <text x="22" y="14" font-family="Georgia,'Times New Roman','Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif" font-size="15.5" fill="#E6EDF3">152<tspan font-size="12.5" font-style="italic" fill="#768390">  stars on GitHub</tspan><tspan fill="#3D444D">   ·   </tspan><tspan fill="#E6EDF3">20</tspan><tspan font-size="12.5" font-style="italic" fill="#768390">  followers</tspan><tspan fill="#3D444D">   ·   </tspan><tspan font-size="12.5" font-style="italic" fill="#768390">@gouzikit</tspan></text>
+  </g>
+</svg>
