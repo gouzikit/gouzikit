@@ -9,9 +9,9 @@
 <p>
   <a href="https://x.com/gouzikit">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/editorial-hero-dark.svg?v=e44303ff" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/editorial-hero-light.svg?v=f21dc591" />
-      <img src="./assets/editorial-hero-light.svg?v=f21dc591" alt="Gouzi — 试图用 AI 搓点真正好用的零废话工具" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/editorial-hero-dark.svg?v=e31f8e21" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/editorial-hero-light.svg?v=f3525f39" />
+      <img src="./assets/editorial-hero-light.svg?v=f3525f39" alt="Gouzi — 试图用 AI 搓点真正好用的零废话工具" width="100%" />
     </picture>
   </a>
 </p>
@@ -31,9 +31,9 @@
   </a>
   <a href="https://github.com/gouzikit/loop">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/work-loop-dark.svg?v=866890d6" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/work-loop-light.svg?v=5a9388a6" />
-      <img src="./assets/work-loop-light.svg?v=5a9388a6" alt="loop 回环 — 轻量桌面 AI 编程工作台，免 Git 秒级存底回滚与手机加密接力" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/work-loop-dark.svg?v=f7881cb6" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/work-loop-light.svg?v=664da6d3" />
+      <img src="./assets/work-loop-light.svg?v=664da6d3" alt="loop 回环 — 轻量桌面 AI 编程工作台，免 Git 秒级存底回滚与手机加密接力" width="100%" />
     </picture>
   </a>
 </p>
