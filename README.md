@@ -9,9 +9,9 @@
 <p>
   <a href="https://x.com/gouzikit">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/editorial-hero-dark.svg?v=3d36b70d" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/editorial-hero-light.svg?v=6bf9df2e" />
-      <img src="./assets/editorial-hero-light.svg?v=6bf9df2e" alt="Gouzi — 试图用 AI 搓点真正好用的零废话工具" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/editorial-hero-dark.svg?v=10714606" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/editorial-hero-light.svg?v=ea8695bd" />
+      <img src="./assets/editorial-hero-light.svg?v=ea8695bd" alt="Gouzi — 试图用 AI 搓点真正好用的零废话工具" width="100%" />
     </picture>
   </a>
 </p>
@@ -24,9 +24,9 @@
   </picture>
   <a href="https://github.com/gouzikit/claude-defender">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/work-defender-dark.svg?v=7bdc29f9" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/work-defender-light.svg?v=d1a05f8d" />
-      <img src="./assets/work-defender-light.svg?v=d1a05f8d" alt="claude-defender — Claude Code 多账号防封隔离、IPv4 守卫与工作区沙箱" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/work-defender-dark.svg?v=9f438cb9" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/work-defender-light.svg?v=8ea078ff" />
+      <img src="./assets/work-defender-light.svg?v=8ea078ff" alt="claude-defender — Claude Code 多账号防封隔离、IPv4 守卫与工作区沙箱" width="100%" />
     </picture>
   </a>
   <a href="https://github.com/gouzikit/loop">
